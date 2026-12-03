@@ -4,6 +4,8 @@
 
 ![Master : pistes dedans, mix stéréo dehors](docs/screenshot-master-fr.png)
 
+![Démo Master : nom et pistes, volume et pan, écoutez, exportez — pas à pas](docs/demo-master-fr.gif)
+
 Web app, votre **mixeur multipiste local** : empilez voix, fond et effets, volume et pan par piste, muet/solo, spectre en direct, rendu d’un mix stéréo WAV 16-bit. Tout tourne sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
