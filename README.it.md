@@ -4,6 +4,8 @@
 
 ![Master: tracce dentro, mix stereo fuori](docs/screenshot-master-it.png)
 
+![Demo Master: nome e tracce, volume e pan, ascolta, esporta — passo passo](docs/demo-master-it.gif)
+
 Web app, il tuo **mixer multitraccia locale**: impila voce, base ed effetti, volume e pan per traccia, mute/solo, spettro live, render di un mix stereo WAV 16-bit. Tutto gira sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
