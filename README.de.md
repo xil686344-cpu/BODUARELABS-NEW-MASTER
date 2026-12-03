@@ -4,6 +4,8 @@
 
 ![Master: Spuren rein, Stereo-Mix raus](docs/screenshot-master-de.png)
 
+![Master-Demo: Name und Spuren, Lautstärke und Pan, anhören, exportieren — Schritt für Schritt](docs/demo-master-de.gif)
+
 Web-App, dein **lokaler Multitrack-Mixer**: Stimme, Bett und Effekte stapeln, Lautstärke und Pan pro Spur, Mute/Solo, Live-Spektrum, Stereo-16-bit-WAV-Mix rendern. Alles läuft auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
