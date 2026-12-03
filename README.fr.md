@@ -1,0 +1,44 @@
+[🇬🇧 English](README.md) | [🇮🇹 Italiano](README.it.md) | [🇪🇸 Español](README.es.md) | **🇫🇷 Français** | [🇩🇪 Deutsch](README.de.md)
+
+# ★ Master
+
+![Master : pistes dedans, mix stéréo dehors](docs/screenshot-master-fr.png)
+
+Web app, votre **mixeur multipiste local** : empilez voix, fond et effets, volume et pan par piste, muet/solo, spectre en direct, rendu d’un mix stéréo WAV 16-bit. Tout tourne sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
+
+## Fonctionnalités
+
+- 🎚️ Pistes illimitées : volume + pan chacune, muet/solo, essai isolé
+- 📊 Spectre en direct, volume master, lecture synchronisée
+- 💿 Mix stéréo WAV rendu hors-ligne, réglages par mix, CSV, recherche
+- 🌐 5 langues d’interface, zéro dépendance, installable, 100 % hors ligne
+
+## Démarrage rapide
+
+```bash
+git clone https://github.com/xil686344-cpu/BoduareLabs-NEW-Master.git
+cd BoduareLabs-NEW-Master
+```
+
+1. Ouvrez `index.html` (ou `python3 server.py`).
+2. + Mixeur : nommez, ajoutez des pistes, réglez les volumes.
+3. ▶ Mix, Exportez le mix WAV.
+
+## Confidentialité
+
+Tout reste sur votre appareil (localStorage pour les réglages ; l’audio n’est ni envoyé ni stocké). La documentation interne est en italien.
+
+## Licence
+
+**MIT © 2026 BoduareLabs** — texte complet dans [`LICENSE`](LICENSE).
+
+
+
+
+
+
+
+
+
+
+<p align="center">BoduareLabs ©</p>
