@@ -4,6 +4,8 @@
 
 ![Master: pistas dentro, mezcla estéreo fuera](docs/screenshot-master-es.png)
 
+![Demo Master: nombre y pistas, volumen y pan, escucha, exporta — paso a paso](docs/demo-master-es.gif)
+
 Web app, tu **mezclador multipista local**: apila voz, base y efectos, volumen y pan por pista, mute/solo, espectro en vivo, render de mezcla estéreo WAV 16-bit. Todo corre en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
